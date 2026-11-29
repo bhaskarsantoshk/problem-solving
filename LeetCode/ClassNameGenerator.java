@@ -31,7 +31,8 @@ public class ClassNameGenerator {
     }
 
     public static void main(String[] args){
-        String s ="45Articulation point in graph\n";
+        String s ="Count number of odd digits in a number\n" +
+                "\n";
         // Expected Output : P392IsSubsequence
         System.out.println("P"+getClassName(s));
     }
