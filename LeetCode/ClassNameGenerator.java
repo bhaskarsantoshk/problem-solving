@@ -31,8 +31,7 @@ public class ClassNameGenerator {
     }
 
     public static void main(String[] args){
-        String s ="Count number of odd digits in a number\n" +
-                "\n";
+        String s ="Factorial of a given number\n";
         // Expected Output : P392IsSubsequence
         System.out.println("P"+getClassName(s));
     }
