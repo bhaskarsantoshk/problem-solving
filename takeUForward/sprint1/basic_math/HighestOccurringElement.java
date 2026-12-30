@@ -12,6 +12,8 @@ public class HighestOccurringElement {
             if ( freq < map.get(num)) {
                 freq = map.get(num);
                 res = num;
+            } else if ( freq == map.get(num)){
+                res = Math.min( res, num);
             }
         }
         return res;
