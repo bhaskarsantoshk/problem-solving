@@ -31,7 +31,7 @@ public class ClassNameGenerator {
     }
 
     public static void main(String[] args){
-        String s ="Count of Prime Numbers till N\n" +
+        String s ="Maximum Product Subarray in an Array\n" +
                 "\n";
         // Expected Output : P392IsSubsequence
         System.out.println("P"+getClassName(s));
